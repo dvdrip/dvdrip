@@ -1,4 +1,4 @@
-I build web apps with .NET and React.
+I build backend APIs with .NET, and web apps with React.
 
 ![C#](https://img.shields.io/badge/C%23-24292f?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJz48cGF0aCBkPSdNOSAzIDcgMjFNMTcgM2wtMiAxOE00IDloMTdNMyAxNWgxNycvPjwvc3ZnPg%3D%3D)
 ![.NET](https://img.shields.io/badge/.NET-24292f?logo=dotnet&logoColor=white)
