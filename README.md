@@ -11,5 +11,5 @@ Software engineer.
 ### Projects
 
 - **[Tavern Board](https://github.com/dvdrip/tavern-board)**: finds, verifies and publishes RPG news. Self-hosted with Docker, built in .NET and React.
-- **[Waystone](https://dvdrip.github.io/waystone/)**: a Path of Exile 2 checklist that remembers where you were. ([code](https://github.com/dvdrip/waystone))
-- **[Universe Map](https://dvdrip.github.io/)**: scroll from the edge of the observable universe down to Earth. ([code](https://github.com/dvdrip/dvdrip.github.io))
+- **[Waystone](https://dvdrip.github.io/waystone/)**: a Path of Exile 2 checklist that remembers where you were.
+- **[Universe Map](https://dvdrip.github.io/)**: scroll from the edge of the observable universe down to Earth.
